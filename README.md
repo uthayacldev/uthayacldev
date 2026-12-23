@@ -2,7 +2,7 @@
 
 ### Cloud & DevOps Professional | Forward Deployed Engineer (FDE) | MultiCloud | DevSecOps | SRE | AI/GenAI Enthusiast
 
-With **16+ years of IT experience**, I am evolving from enterprise infrastructure engineering into Cloud, DevOps, DevSecOps, SRE and Forward Deployed Engineering.
+With **17+ years of IT experience**, I am evolving from enterprise infrastructure engineering into Cloud, DevOps, DevSecOps, SRE and Forward Deployed Engineering.
 
 My technical journey combines enterprise infrastructure expertise with cloud-native engineering, automation, application development, CI/CD, containerization and AI-driven solutions.
 
