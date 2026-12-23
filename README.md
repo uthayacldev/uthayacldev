@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Uthayaraj Balamurugan</h1>
-<h3 align="center">Cloud & DevOps Enthusiast | Automation Advocate | Continuous Learner</h3>
+<h3 align="center">Cloud | DevOps | DevSecOps | AI Enthusiast with Python and Node.JS | Automation Advocate | Continuous Learner</h3>
 
 ---
 
@@ -23,6 +23,10 @@
   <img src="https://img.shields.io/badge/Nexus-000000?style=for-the-badge&logo=sonatype&logoColor=white"/>
   <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
   <img src="https://img.shields.io/badge/Active_Directory-008AD7?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://jsdelivr.net" alt="Python" width="40" height="40" />
+  <img src="https://simpleicons.org" alt="Trivy" width="40" height="40" />
+  <img src="https://jsdelivr.net" alt="Node.js" width="40" height="40" />
+  <img src="https://simpleicons.org" alt="DevSecOps" width="40" height="40" />
 
 </p>
 
